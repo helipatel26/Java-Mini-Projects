@@ -34,4 +34,4 @@ Run:
 java Project
 
 ## 👩‍💻 Author
-Heli
+Heli Patel
