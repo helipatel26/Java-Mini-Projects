@@ -45,4 +45,6 @@ A Java program that analyzes a line of text entered by the user. It performs dif
 To practice Java string manipulation, arrays, collections, and problem-solving by building a simple text analysis program.
 
 ---
-**Part of my Java Mini Projects collection.**
+👩‍💻 Author
+
+Heli Patel
